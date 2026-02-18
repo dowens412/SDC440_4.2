@@ -1,0 +1,6 @@
+@David_Owens_GP_HostAddress = http://localhost:5231
+
+GET {{David_Owens_GP_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
